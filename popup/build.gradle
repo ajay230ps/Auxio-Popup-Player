@@ -84,7 +84,6 @@ kotlin {
 }
 
 dependencies {
-    implementation "org.jetbrains.kotlin:kotlin-stdlib:$kotlin_version"
     implementation "androidx.core:core-ktx:$core_version"
     implementation "androidx.appcompat:appcompat:1.8.0"
     implementation "androidx.activity:activity-ktx:1.13.0"
