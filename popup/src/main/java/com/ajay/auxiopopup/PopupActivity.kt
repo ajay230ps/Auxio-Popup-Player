@@ -24,6 +24,7 @@ import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import com.ajay.auxiopopup.databinding.ActivityPopupBinding
 import com.google.android.material.slider.Slider
+import java.util.Locale
 
 class PopupActivity : AppCompatActivity() {
     private val viewModel: PopupViewModel by viewModels()
@@ -117,6 +118,12 @@ class PopupActivity : AppCompatActivity() {
                 }
             }
         )
+
+        binding.popupSeek.addOnChangeListener { _, value, fromUser ->
+            if (fromUser) {
+                binding.popupPosition.text = formatTime(value.toLong())
+            }
+        }
 
         binding.popupFilename.isSelected = true
         binding.popupSubtitle.isSelected = true
@@ -232,14 +239,28 @@ class PopupActivity : AppCompatActivity() {
         val duration = viewModel.player.duration
         if (duration != C.TIME_UNSET && duration > 0) {
             binding.popupSeek.valueTo = duration.toFloat()
+            binding.popupDuration.text = formatTime(duration)
         }
     }
 
     private fun updateProgress() {
         if (seeking) return
         val slider = binding.popupSeek
-        val position = viewModel.player.currentPosition.toFloat()
-        slider.value = position.coerceIn(slider.valueFrom, slider.valueTo)
+        val position = viewModel.player.currentPosition.coerceAtLeast(0L)
+        slider.value = position.toFloat().coerceIn(slider.valueFrom, slider.valueTo)
+        binding.popupPosition.text = formatTime(position)
+    }
+
+    private fun formatTime(ms: Long): String {
+        val totalSeconds = (ms / 1000L).coerceAtLeast(0L)
+        val hours = totalSeconds / 3600
+        val minutes = (totalSeconds % 3600) / 60
+        val seconds = totalSeconds % 60
+        return if (hours > 0) {
+            String.format(Locale.US, "%d:%02d:%02d", hours, minutes, seconds)
+        } else {
+            String.format(Locale.US, "%02d:%02d", minutes, seconds)
+        }
     }
 
     private fun displayName(uri: Uri?): String? {
