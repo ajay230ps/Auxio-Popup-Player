@@ -25,6 +25,8 @@
         <item name="android:windowBackground">@android:color/transparent</item>
         <item name="android:windowNoTitle">true</item>
         <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:fontFamily">@font/google_sans_flex</item>
+        <item name="fontFamily">@font/google_sans_flex</item>
     </style>
 
     <style name="ShapeAppearanceOverlay.Auxio.PopupCover" parent="">
@@ -40,6 +42,7 @@
         <item name="android:marqueeRepeatLimit">marquee_forever</item>
         <item name="android:textColor">?android:attr/textColorPrimary</item>
         <item name="android:textAppearance">?attr/textAppearanceLabelLargeEmphasized</item>
+        <item name="android:fontVariationSettings">'wdth' 88, 'wght' 600</item>
     </style>
 
     <style name="Widget.Auxio.TextView.Secondary.Compact" parent="Widget.AppCompat.TextView">
@@ -49,6 +52,7 @@
         <item name="android:ellipsize">end</item>
         <item name="android:textColor">?android:attr/textColorSecondary</item>
         <item name="android:textAppearance">?attr/textAppearanceBodySmall</item>
+        <item name="android:fontVariationSettings">'wdth' 88, 'wght' 400</item>
     </style>
 
     <style name="ThemeOverlay.Auxio.Button.PrimaryTonal" parent="">
