@@ -6,22 +6,15 @@
 
 <p align="center">
   A lightweight, standalone translucent popup audio player for Android.<br/>
-  Open audio files directly from file managers or other apps—without launching a full music library or cluttering your app drawer.
+  Open audio files directly from file managers or other apps—without launching a full music library or cluttering your app drawer.<br/>
+  Built on top of <strong>Media3 (ExoPlayer)</strong> and Auxio's custom <strong>FFmpeg</strong> decoder extension for lossless and high-res playback out of the box.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ajay230ps/Auxio-Popup-Player/releases"><img src="https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release" alt="Latest Release" /></a>
-  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Android" />
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPLv3" /></a>
+  <a href="[https://github.com/ajay230ps/Auxio-Popup-Player/releases](https://github.com/ajay230ps/Auxio-Popup-Player/releases)"><img src="[https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release](https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release)" alt="Latest Release" /></a>
+  <img src="[https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)" alt="Android" />
+  <a href="LICENSE"><img src="[https://img.shields.io/badge/License-GPLv3-blue.svg](https://img.shields.io/badge/License-GPLv3-blue.svg)" alt="License: GPLv3" /></a>
 </p>
-
----
-
-# Auxio Popup Player
-
-A lightweight, standalone translucent popup audio player for Android. Designed to play audio files opened directly from file managers or other apps—without launching a full music library or cluttering your app drawer.
-
-Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder extension, it plays lossless and high-res formats right out of the box.
 
 ---
 
@@ -55,23 +48,23 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 <details>
 <summary><strong>Music Credits (Featured in Screenshots)</strong></summary>
 
-* **Song:** Julius Dreisig & Zeus X Crona - Invisible [NCS Release]  
+- **Song:** Julius Dreisig & Zeus X Crona - Invisible [NCS Release]  
   Music provided by NoCopyrightSounds  
   Free Download/Stream: [https://ncs.io/invisible](https://ncs.io/invisible)
 
-* **Song:** Amilo - Six Stars  
+- **Song:** Amilo - Six Stars  
   Music provided by NoCopyrightSounds  
   Free Download/Stream: [https://ncs.io/sixstars](https://ncs.io/sixstars)
 
-* **Song:** Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]  
+- **Song:** Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]  
   Music provided by NoCopyrightSounds  
   Free Download/Stream: [https://ncs.io/fearless2](https://ncs.io/fearless2)
 
-* **Song:** Lost Sky - Dreams [NCS Release]  
+- **Song:** Lost Sky - Dreams [NCS Release]  
   Music provided by NoCopyrightSounds  
   Free Download/Stream: [https://ncs.io/dreams](https://ncs.io/dreams)
 
-* **Song:** Rival x Cadmium - Seasons (feat. Harley Bird) [NCS Release]  
+- **Song:** Rival x Cadmium - Seasons (feat. Harley Bird) [NCS Release]  
   Music provided by NoCopyrightSounds  
   Free Download/Stream: [https://ncs.io/seasons](https://ncs.io/seasons)
 
@@ -100,6 +93,8 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 3. Choose **Auxio Popup Player** from the *"Open with"* chooser (and optionally set it as your default handler).
 4. Tap the **headphones icon** if you want playback to continue after closing the popup.
 
+> **Note:** Because there is no launcher icon, manage permissions or uninstall the app via **Settings → Apps → Auxio Popup Player**.
+
 ---
 
 ## Building
@@ -107,8 +102,11 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 Building locally requires **JDK 21** and `ninja-build` (on Linux) along with the vendored Media3 + FFmpeg repository ([`OxygenCobalt/media`](https://github.com/OxygenCobalt/media)).
 
 ```bash
-git clone --recurse-submodules [https://github.com/OxygenCobalt/media.git](https://github.com/OxygenCobalt/media.git) media
+git clone --recurse-submodules https://github.com/OxygenCobalt/media.git media
 ./gradlew :popup:assembleRelease
+```
+
+You can also trigger signed Release or Debug builds directly from the **Actions** tab on GitHub (release builds automatically generate a private Draft Release).
 
 ---
 
