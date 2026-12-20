@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="[https://github.com/ajay230ps/Auxio-Popup-Player/releases](https://github.com/ajay230ps/Auxio-Popup-Player/releases)"><img src="[https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release](https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release)" alt="Latest Release" /></a>
-  <img src="[https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)" alt="Android" />
-  <a href="LICENSE"><img src="[https://img.shields.io/badge/License-GPLv3-blue.svg](https://img.shields.io/badge/License-GPLv3-blue.svg)" alt="License: GPLv3" /></a>
+  <a href="https://github.com/ajay230ps/Auxio-Popup-Player/releases"><img src="https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Android" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPLv3" /></a>
 </p>
 
 ---
