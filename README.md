@@ -20,9 +20,13 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 </p>
 
 ### Tablet
-| Portrait | Landscape |
-| :---: | :---: |
-| <img src="screenshots/auxiopopup_tablet_portrait.jpg" width="260" alt="Tablet Portrait"/> | <img src="screenshots/auxiopopup_tablet_landscape.jpg" width="460" alt="Tablet Landscape"/> |
+<p align="center">
+  <img src="screenshots/auxiopopup_tablet_portrait.jpg" width="27%" alt="Tablet Portrait" />
+  <img src="screenshots/auxiopopup_tablet_landscape.jpg" width="67%" alt="Tablet Landscape" />
+</p>
+<p align="center">
+  <sub>Portrait · Landscape</sub>
+</p>
 
 <details>
 <summary><strong>Music Credits (Featured in Screenshots)</strong></summary>
