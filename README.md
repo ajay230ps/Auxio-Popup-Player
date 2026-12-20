@@ -89,7 +89,7 @@ You can also trigger signed Release or Debug builds directly from the **Actions*
 >
 > **Auxio Popup Player** exists entirely because of the incredible work behind **[Auxio](https://github.com/OxygenCobalt/Auxio)**.
 >
-> Auxio is my daily-driver music player, and this standalone popup player is built directly on top of its design language, Media3/FFmpeg playback foundation, and Material 3 Expressive styling.
+> Auxio is my daily-driver music player, and this standalone popup player is built directly on top of its design language and Media3/FFmpeg playback foundation.
 >
 > Massive respect and gratitude to **[OxygenCobalt](https://github.com/OxygenCobalt)** for building and maintaining one of the best open-source music players on Android. If you haven't already, please check out and support the original **[Auxio repository](https://github.com/OxygenCobalt/Auxio)**!
 
