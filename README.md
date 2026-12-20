@@ -99,3 +99,10 @@ You can also trigger signed Release or Debug builds directly from the **Actions*
 
 - Built upon the music player and Media3/FFmpeg setup from [Auxio](https://github.com/OxygenCobalt/Auxio) by [OxygenCobalt](https://github.com/OxygenCobalt).
 - Licensed under the **GNU General Public License v3.0 (GPLv3)** — see the [LICENSE](LICENSE) file for details.
+
+---
+
+## Disclaimer
+
+> [!NOTE]
+> This project was **entirely vibe-coded** using **Claude AI** and **Gemini AI**. While it has been tested on Android phones and tablets, please review the code or test carefully before relying on it for anything critical.
