@@ -1,3 +1,22 @@
+<p align="center">
+  <img src="assets/auxio_popup_icon.svg" width="112" alt="Auxio Popup Player Icon" />
+</p>
+
+<h1 align="center">Auxio Popup Player</h1>
+
+<p align="center">
+  A lightweight, standalone translucent popup audio player for Android.<br/>
+  Open audio files directly from file managers or other apps—without launching a full music library or cluttering your app drawer.
+</p>
+
+<p align="center">
+  <a href="https://github.com/ajay230ps/Auxio-Popup-Player/releases"><img src="https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release" alt="Latest Release" /></a>
+  <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Android" />
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPLv3" /></a>
+</p>
+
+---
+
 # Auxio Popup Player
 
 A lightweight, standalone translucent popup audio player for Android. Designed to play audio files opened directly from file managers or other apps—without launching a full music library or cluttering your app drawer.
@@ -74,27 +93,22 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 
 ---
 
-## Usage
+## Installation & Usage
 
-1. Download and install the latest APK (`com.ajay.auxiopopup`) from the [Releases](../../releases) page.
+1. Download the latest `Auxio-Popup-Player-v*.apk` from the [Releases](https://github.com/ajay230ps/Auxio-Popup-Player/releases) page and install it (`com.ajay.auxiopopup`).
 2. Open any audio file from your file manager (or any app that sends audio intents).
 3. Choose **Auxio Popup Player** from the *"Open with"* chooser (and optionally set it as your default handler).
 4. Tap the **headphones icon** if you want playback to continue after closing the popup.
-
-> **Note:** Because there is no launcher icon, manage permissions or uninstall the app via **Settings → Apps → Auxio Popup Player**.
 
 ---
 
 ## Building
 
-This project uses the vendored Media3 + FFmpeg submodule (`OxygenCobalt/media`).
+Building locally requires **JDK 21** and `ninja-build` (on Linux) along with the vendored Media3 + FFmpeg repository ([`OxygenCobalt/media`](https://github.com/OxygenCobalt/media)).
 
 ```bash
-git submodule update --init --recursive
+git clone --recurse-submodules [https://github.com/OxygenCobalt/media.git](https://github.com/OxygenCobalt/media.git) media
 ./gradlew :popup:assembleRelease
-```
-
-You can also trigger signed Release or Debug builds directly from the **Actions** tab on GitHub.
 
 ---
 
