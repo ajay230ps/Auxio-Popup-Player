@@ -9,9 +9,24 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 ## Screenshots
 
 ### Phone
-| Light | Dark | Background Playback | Notification |
-| :---: | :---: | :---: | :---: |
-| <img src="screenshots/auxiopopup_phone_light.jpg" width="200" alt="Phone Light"/> | <img src="screenshots/auxiopopup_phone_dark.jpg" width="200" alt="Phone Dark"/> | <img src="screenshots/auxiopopup_phone_background_playback.jpg" width="200" alt="Background Playback"/> | <img src="screenshots/auxiopopup_phone_background_notification.jpg" width="200" alt="Notification"/> |
+<table>
+  <tr>
+    <th width="50%" align="center">Light</th>
+    <th width="50%" align="center">Dark</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/auxiopopup_phone_light.jpg" width="240" alt="Phone Light"/></td>
+    <td align="center"><img src="screenshots/auxiopopup_phone_dark.jpg" width="240" alt="Phone Dark"/></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Background Playback</th>
+    <th width="50%" align="center">Notification</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/auxiopopup_phone_background_playback.jpg" width="240" alt="Background Playback"/></td>
+    <td align="center"><img src="screenshots/auxiopopup_phone_background_notification.jpg" width="240" alt="Notification"/></td>
+  </tr>
+</table>
 
 ### Tablet
 | Portrait | Landscape |
