@@ -6,6 +6,45 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 
 ---
 
+## Screenshots
+
+### Phone
+| Light | Dark | Background Playback | Notification |
+| :---: | :---: | :---: | :---: |
+| <img src="screenshots/auxiopopup_phone_light.jpg" width="200" alt="Phone Light"/> | <img src="screenshots/auxiopopup_phone_dark.jpg" width="200" alt="Phone Dark"/> | <img src="screenshots/auxiopopup_phone_background_playback.jpg" width="200" alt="Background Playback"/> | <img src="screenshots/auxiopopup_phone_background_notification.jpg" width="200" alt="Notification"/> |
+
+### Tablet
+| Portrait | Landscape |
+| :---: | :---: |
+| <img src="screenshots/auxiopopup_tablet_portrait.jpg" width="260" alt="Tablet Portrait"/> | <img src="screenshots/auxiopopup_tablet_landscape.jpg" width="460" alt="Tablet Landscape"/> |
+
+<details>
+<summary><strong>Music Credits (Featured in Screenshots)</strong></summary>
+
+* **Song:** Julius Dreisig & Zeus X Crona - Invisible [NCS Release]  
+  Music provided by NoCopyrightSounds  
+  Free Download/Stream: [https://ncs.io/invisible](https://ncs.io/invisible)
+
+* **Song:** Amilo - Six Stars  
+  Music provided by NoCopyrightSounds  
+  Free Download/Stream: [https://ncs.io/sixstars](https://ncs.io/sixstars)
+
+* **Song:** Lost Sky x Chris Linton - Fearless Pt. II [NCS Release]  
+  Music provided by NoCopyrightSounds  
+  Free Download/Stream: [https://ncs.io/fearless2](https://ncs.io/fearless2)
+
+* **Song:** Lost Sky - Dreams [NCS Release]  
+  Music provided by NoCopyrightSounds  
+  Free Download/Stream: [https://ncs.io/dreams](https://ncs.io/dreams)
+
+* **Song:** Rival x Cadmium - Seasons (feat. Harley Bird) [NCS Release]  
+  Music provided by NoCopyrightSounds  
+  Free Download/Stream: [https://ncs.io/seasons](https://ncs.io/seasons)
+
+</details>
+
+---
+
 ## Features
 
 - **Instant Popup Overlay:** Opens as a floating Material 3 card over your current app; tap outside to dismiss.
@@ -44,7 +83,19 @@ You can also trigger signed Release or Debug builds directly from the **Actions*
 
 ---
 
-## Credits & License
+## Credits & Acknowledgments
+
+> ### Huge thanks to [OxygenCobalt](https://github.com/OxygenCobalt) — creator of [Auxio](https://github.com/OxygenCobalt/Auxio)
+>
+> **Auxio Popup Player** exists entirely because of the incredible work behind **[Auxio](https://github.com/OxygenCobalt/Auxio)**.
+>
+> Auxio is my daily-driver music player, and this standalone popup player is built directly on top of its design language, Media3/FFmpeg playback foundation, and Material 3 Expressive styling.
+>
+> Massive respect and gratitude to **[OxygenCobalt](https://github.com/OxygenCobalt)** for building and maintaining one of the best open-source music players on Android. If you haven't already, please check out and support the original **[Auxio repository](https://github.com/OxygenCobalt/Auxio)**!
+
+---
+
+## License
 
 - Built upon the music player and Media3/FFmpeg setup from [Auxio](https://github.com/OxygenCobalt/Auxio) by [OxygenCobalt](https://github.com/OxygenCobalt).
 - Licensed under the **GNU General Public License v3.0 (GPLv3)** — see the [LICENSE](LICENSE) file for details.
