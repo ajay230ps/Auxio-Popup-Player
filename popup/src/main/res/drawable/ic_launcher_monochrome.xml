@@ -1,0 +1,35 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:translateX="9.2"
+        android:translateY="9.2"
+        android:scaleX="0.175"
+        android:scaleY="0.175">
+
+        <!-- Simplified 'A' Silhouette -->
+        <path
+            android:pathData="M148,342 L256,126 L354,300"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="52"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Outlined Popup Pill + Play + Waveform -->
+        <path
+            android:pathData="M192,328 H320 A42,42 0 0 1 320,412 H192 A42,42 0 0 1 192,328 Z"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="12" />
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M192,353 L220,370 L192,387 Z" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="8"
+            android:strokeLineCap="round"
+            android:pathData="M244,360 L244,380 M262,348 L262,392 M280,358 L280,382 M298,354 L298,386 M316,362 L316,378" />
+    </group>
+</vector>
