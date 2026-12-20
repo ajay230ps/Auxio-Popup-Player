@@ -61,7 +61,7 @@ Built on top of **Media3 (ExoPlayer)** and Auxio's custom **FFmpeg** decoder ext
 
 ## Usage
 
-1. Install the APK (`com.ajay.auxiopopup`).
+1. Download and install the latest APK (`com.ajay.auxiopopup`) from the [Releases](../../releases) page.
 2. Open any audio file from your file manager (or any app that sends audio intents).
 3. Choose **Auxio Popup Player** from the *"Open with"* chooser (and optionally set it as your default handler).
 4. Tap the **headphones icon** if you want playback to continue after closing the popup.
