@@ -5,12 +5,13 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Scaled (0.88x) & Centered Inside 108dp Adaptive Safe Zone -->
+    <!-- Strictly inside 66dp safe circle (31.1dp max radius) & optically centered -->
     <group
-        android:translateX="9.2"
-        android:translateY="9.2"
-        android:scaleX="0.175"
-        android:scaleY="0.175">
+        android:translateX="14.0"
+        android:translateY="11.8"
+        android:scaleX="0.155"
+        android:scaleY="0.155">
+
 
         <!-- 1. Main Auxio-Inspired Geometric Music-Note Mark -->
         <path
