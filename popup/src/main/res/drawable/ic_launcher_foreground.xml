@@ -7,10 +7,10 @@
 
     <!-- Scaled (0.88x) & Centered Inside 108dp Adaptive Safe Zone -->
     <group
-        android:translateX="6.49"
-        android:translateY="6.49"
-        android:scaleX="0.1856"
-        android:scaleY="0.1856">
+        android:translateX="9.2"
+        android:translateY="9.2"
+        android:scaleX="0.175"
+        android:scaleY="0.175">
 
         <!-- 1. Main Auxio-Inspired Geometric Music-Note Mark -->
         <path
