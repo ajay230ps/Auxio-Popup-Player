@@ -4,11 +4,12 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
+    <!-- Strictly inside 66dp safe circle (31.1dp max radius) & optically centered -->
     <group
-        android:translateX="6.49"
-        android:translateY="6.49"
-        android:scaleX="0.1856"
-        android:scaleY="0.1856">
+        android:translateX="14.0"
+        android:translateY="11.8"
+        android:scaleX="0.155"
+        android:scaleY="0.155">
 
         <!-- Music Note Silhouette (Stopped Cleanly Above Pill) -->
         <path
