@@ -5,124 +5,110 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Scaled into the 66dp Adaptive Icon Safe Zone -->
+    <!-- Scaled (0.88x) & Centered Inside 108dp Adaptive Safe Zone -->
     <group
-        android:translateX="9.2"
-        android:translateY="9.2"
-        android:scaleX="0.175"
-        android:scaleY="0.175">
+        android:translateX="6.49"
+        android:translateY="6.49"
+        android:scaleX="0.1856"
+        android:scaleY="0.1856">
 
-        <!-- Right Leg (Behind Fold) -->
+        <!-- 1. Main Auxio-Inspired Geometric Music-Note Mark -->
         <path
-            android:pathData="M256,126 L354,310"
-            android:strokeWidth="58"
-            android:strokeLineCap="round">
-            <aapt:attr name="android:strokeColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="256"
-                    android:startY="126"
-                    android:endX="354"
-                    android:endY="310">
-                    <item android:offset="0.0" android:color="#FFD464F7" />
-                    <item android:offset="0.55" android:color="#FF9B4BF5" />
-                    <item android:offset="1.0" android:color="#FF6D3AE0" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- Left Leg + Smooth Apex -->
-        <path
-            android:pathData="M148,354 L256,126 L288,186"
-            android:strokeWidth="58"
+            android:pathData="M212,258 L136,334 L208,406 L278,336 L278,96 L390,208"
+            android:strokeWidth="46"
             android:strokeLineCap="round"
             android:strokeLineJoin="round">
             <aapt:attr name="android:strokeColor">
                 <gradient
                     android:type="linear"
                     android:startX="210"
-                    android:startY="120"
-                    android:endX="170"
-                    android:endY="360">
-                    <item android:offset="0.0" android:color="#FFFF8DA8" />
-                    <item android:offset="0.35" android:color="#FFDF6CF5" />
-                    <item android:offset="0.75" android:color="#FF9C51F5" />
-                    <item android:offset="1.0" android:color="#FF7442F5" />
+                    android:startY="86"
+                    android:endX="290"
+                    android:endY="416">
+                    <item android:offset="0.0" android:color="#FF4DA3FF" />
+                    <item android:offset="0.48" android:color="#FF1677F5" />
+                    <item android:offset="1.0" android:color="#FF0057D6" />
                 </gradient>
             </aapt:attr>
         </path>
 
-        <!-- Bottom Sweeping Fold -->
-        <path
-            android:pathData="M122,346 C116,376 144,394 178,386 L364,344 C394,338 400,310 386,286 L344,214 C356,254 336,284 294,294 L146,326 C130,330 124,336 122,346 Z">
-            <aapt:attr name="android:fillColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="125"
-                    android:startY="380"
-                    android:endX="390"
-                    android:endY="270">
-                    <item android:offset="0.0" android:color="#FF7B4BF7" />
-                    <item android:offset="0.40" android:color="#FF6C8CF7" />
-                    <item android:offset="0.78" android:color="#FF56D8F5" />
-                    <item android:offset="1.0" android:color="#FF6DF2F2" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- Subtle Pill Drop Shadow -->
-        <path
-            android:fillColor="#4D050814"
-            android:pathData="M192,334 H320 A42,42 0 0 1 320,418 H192 A42,42 0 0 1 192,334 Z" />
-
-        <!-- Frosted Glassmorphic Popup Pill -->
-        <path
-            android:pathData="M192,328 H320 A42,42 0 0 1 320,412 H192 A42,42 0 0 1 192,328 Z"
-            android:strokeWidth="3">
+        <!-- 2. Frosted Blue Glass Player Pill Fill -->
+        <path android:pathData="M160,346 H352 A38,38 0 0 1 390,384 V400 A38,38 0 0 1 352,438 H160 A38,38 0 0 1 122,400 V384 A38,38 0 0 1 160,346 Z">
             <aapt:attr name="android:fillColor">
                 <gradient
                     android:type="linear"
                     android:startX="256"
-                    android:startY="328"
+                    android:startY="346"
                     android:endX="256"
-                    android:endY="412">
-                    <item android:offset="0.0" android:color="#52FFFFFF" />
-                    <item android:offset="0.45" android:color="#29C8DCF8" />
-                    <item android:offset="1.0" android:color="#3DEBF1FA" />
+                    android:endY="438">
+                    <item android:offset="0.0" android:color="#BDDCEAF9" />
+                    <item android:offset="0.45" android:color="#D18AA6CB" />
+                    <item android:offset="1.0" android:color="#FA4E70A6" />
                 </gradient>
             </aapt:attr>
+        </path>
+
+        <!-- Subtle Curved Top Glass Highlight Sheen -->
+        <path android:pathData="M160,347 H352 A37,37 0 0 1 389,384 V386 Q256,364 123,386 V384 A37,37 0 0 1 160,347 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="256"
+                    android:startY="347"
+                    android:endX="256"
+                    android:endY="386">
+                    <item android:offset="0.0" android:color="#66FFFFFF" />
+                    <item android:offset="1.0" android:color="#00FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Delicate Inner Glass Specular Rim (1.5px Inset) -->
+        <path
+            android:pathData="M160,347.5 H352 A36.5,36.5 0 0 1 388.5,384 V400 A36.5,36.5 0 0 1 352,436.5 H160 A36.5,36.5 0 0 1 123.5,400 V384 A36.5,36.5 0 0 1 160,347.5 Z"
+            android:strokeWidth="1.5">
             <aapt:attr name="android:strokeColor">
                 <gradient
                     android:type="linear"
                     android:startX="256"
-                    android:startY="328"
+                    android:startY="347.5"
                     android:endX="256"
-                    android:endY="412">
-                    <item android:offset="0.0" android:color="#CCFFFFFF" />
-                    <item android:offset="0.50" android:color="#40B8CCF0" />
-                    <item android:offset="1.0" android:color="#99FFFFFF" />
+                    android:endY="436.5">
+                    <item android:offset="0.0" android:color="#85FFFFFF" />
+                    <item android:offset="0.55" android:color="#38C8E1FF" />
+                    <item android:offset="1.0" android:color="#529AC4FA" />
                 </gradient>
             </aapt:attr>
         </path>
 
-        <!-- Play Button -->
+        <!-- 3. Harmonious Directional Dark-Blue Outer Border -->
+        <path
+            android:pathData="M160,346 H352 A38,38 0 0 1 390,384 V400 A38,38 0 0 1 352,438 H160 A38,38 0 0 1 122,400 V384 A38,38 0 0 1 160,346 Z"
+            android:strokeWidth="3">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="256"
+                    android:startY="346"
+                    android:endX="256"
+                    android:endY="438">
+                    <item android:offset="0.0" android:color="#BF436EA8" />
+                    <item android:offset="0.5" android:color="#BF2E5890" />
+                    <item android:offset="1.0" android:color="#BF1F457A" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- 4. Pure White Rounded Play Triangle -->
         <path
             android:fillColor="#FFFFFFFF"
-            android:strokeColor="#FFFFFFFF"
-            android:strokeWidth="5"
-            android:strokeLineJoin="round"
-            android:pathData="M192,353 L220,370 L192,387 Z" />
+            android:pathData="M164,373 Q164,365 172,370 L201,387 Q208,392 201,397 L172,414 Q164,419 164,411 Z" />
 
-        <!-- Audio Waveform Bars -->
-        <path android:strokeColor="#E6FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M242,362 L242,378" />
-        <path android:strokeColor="#F2FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M252,354 L252,386" />
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M262,346 L262,394" />
-        <path android:strokeColor="#F2FFFFFF" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M272,356 L272,384" />
-        <path android:strokeColor="#CCEBF1FA" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M282,362 L282,378" />
-        <path android:strokeColor="#A6DCE6F7" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M292,364 L292,376" />
-        <path android:strokeColor="#99DCE6F7" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M302,358 L302,382" />
-        <path android:strokeColor="#8CDCE6F7" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M312,352 L312,388" />
-        <path android:strokeColor="#80DCE6F7" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M322,360 L322,380" />
-        <path android:strokeColor="#73DCE6F7" android:strokeWidth="6" android:strokeLineCap="round" android:pathData="M332,365 L332,375" />
+        <!-- 5 Symmetrical Rounded Vertical Waveform Bars -->
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M244,382 V402" />
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M268,373 V411" />
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M292,364 V420" />
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M316,373 V411" />
+        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M340,382 V402" />
     </group>
 </vector>
