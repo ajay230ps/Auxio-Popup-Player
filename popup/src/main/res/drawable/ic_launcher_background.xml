@@ -5,110 +5,19 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Scaled (0.88x) & Centered Inside 108dp Adaptive Safe Zone -->
-    <group
-        android:translateX="6.49"
-        android:translateY="6.49"
-        android:scaleX="0.1856"
-        android:scaleY="0.1856">
-
-        <!-- 1. Main Auxio-Inspired Geometric Music-Note Mark -->
-        <path
-            android:pathData="M212,258 L136,334 L208,406 L278,336 L278,96 L390,208"
-            android:strokeWidth="46"
-            android:strokeLineCap="round"
-            android:strokeLineJoin="round">
-            <aapt:attr name="android:strokeColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="210"
-                    android:startY="86"
-                    android:endX="290"
-                    android:endY="416">
-                    <item android:offset="0.0" android:color="#FF4DA3FF" />
-                    <item android:offset="0.48" android:color="#FF1677F5" />
-                    <item android:offset="1.0" android:color="#FF0057D6" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- 2. Frosted Blue Glass Player Pill Fill -->
-        <path android:pathData="M160,346 H352 A38,38 0 0 1 390,384 V400 A38,38 0 0 1 352,438 H160 A38,38 0 0 1 122,400 V384 A38,38 0 0 1 160,346 Z">
-            <aapt:attr name="android:fillColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="256"
-                    android:startY="346"
-                    android:endX="256"
-                    android:endY="438">
-                    <item android:offset="0.0" android:color="#BDDCEAF9" />
-                    <item android:offset="0.45" android:color="#D18AA6CB" />
-                    <item android:offset="1.0" android:color="#FA4E70A6" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- Subtle Curved Top Glass Highlight Sheen -->
-        <path android:pathData="M160,347 H352 A37,37 0 0 1 389,384 V386 Q256,364 123,386 V384 A37,37 0 0 1 160,347 Z">
-            <aapt:attr name="android:fillColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="256"
-                    android:startY="347"
-                    android:endX="256"
-                    android:endY="386">
-                    <item android:offset="0.0" android:color="#66FFFFFF" />
-                    <item android:offset="1.0" android:color="#00FFFFFF" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- Delicate Inner Glass Specular Rim (1.5px Inset) -->
-        <path
-            android:pathData="M160,347.5 H352 A36.5,36.5 0 0 1 388.5,384 V400 A36.5,36.5 0 0 1 352,436.5 H160 A36.5,36.5 0 0 1 123.5,400 V384 A36.5,36.5 0 0 1 160,347.5 Z"
-            android:strokeWidth="1.5">
-            <aapt:attr name="android:strokeColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="256"
-                    android:startY="347.5"
-                    android:endX="256"
-                    android:endY="436.5">
-                    <item android:offset="0.0" android:color="#85FFFFFF" />
-                    <item android:offset="0.55" android:color="#38C8E1FF" />
-                    <item android:offset="1.0" android:color="#529AC4FA" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- 3. Harmonious Directional Dark-Blue Outer Border -->
-        <path
-            android:pathData="M160,346 H352 A38,38 0 0 1 390,384 V400 A38,38 0 0 1 352,438 H160 A38,38 0 0 1 122,400 V384 A38,38 0 0 1 160,346 Z"
-            android:strokeWidth="3">
-            <aapt:attr name="android:strokeColor">
-                <gradient
-                    android:type="linear"
-                    android:startX="256"
-                    android:startY="346"
-                    android:endX="256"
-                    android:endY="438">
-                    <item android:offset="0.0" android:color="#BF436EA8" />
-                    <item android:offset="0.5" android:color="#BF2E5890" />
-                    <item android:offset="1.0" android:color="#BF1F457A" />
-                </gradient>
-            </aapt:attr>
-        </path>
-
-        <!-- 4. Pure White Rounded Play Triangle -->
-        <path
-            android:fillColor="#FFFFFFFF"
-            android:pathData="M164,373 Q164,365 172,370 L201,387 Q208,392 201,397 L172,414 Q164,419 164,411 Z" />
-
-        <!-- 5 Symmetrical Rounded Vertical Waveform Bars -->
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M244,382 V402" />
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M268,373 V411" />
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M292,364 V420" />
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M316,373 V411" />
-        <path android:strokeColor="#FFFFFFFF" android:strokeWidth="12" android:strokeLineCap="round" android:pathData="M340,382 V402" />
-    </group>
+    <!-- Clean Material 3 Ice-White Adaptive Background -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="18"
+                android:startY="0"
+                android:endX="90"
+                android:endY="108">
+                <item android:offset="0.0" android:color="#FFFFFFFF" />
+                <item android:offset="0.65" android:color="#FFF5F9FF" />
+                <item android:offset="1.0" android:color="#FFE6F0FC" />
+            </gradient>
+        </aapt:attr>
+    </path>
 </vector>
