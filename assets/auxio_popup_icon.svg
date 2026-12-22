@@ -1,116 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    
-    <radialGradient id="bgGrad" cx="30%" cy="25%" r="80%">
-      <stop offset="0%" stop-color="#223559" />
-      <stop offset="55%" stop-color="#15203A" />
-      <stop offset="100%" stop-color="#0C1326" />
-    </radialGradient>
-
-    
-    <radialGradient id="ambientGlow" cx="50%" cy="52%" r="42%">
-      <stop offset="0%" stop-color="#7B4DFF" stop-opacity="0.28" />
-      <stop offset="55%" stop-color="#38D4F5" stop-opacity="0.10" />
-      <stop offset="100%" stop-color="#0C1326" stop-opacity="0" />
-    </radialGradient>
-
-    
-    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6B86B8" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#3A4F7A" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#4A3F7A" stop-opacity="0.45" />
+    <!-- Auxio Folded-Note Diagonal-Vertical Gradient -->
+    <linearGradient id="noteGrad" x1="210" y1="86" x2="290" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4DA3FF" />
+      <stop offset="48%" stop-color="#1677F5" />
+      <stop offset="100%" stop-color="#0057D6" />
     </linearGradient>
 
-    
-    <linearGradient id="leftLegGrad" x1="25%" y1="15%" x2="55%" y2="90%">
-      <stop offset="0%" stop-color="#FF8DA8" />
-      <stop offset="35%" stop-color="#DF6CF5" />
-      <stop offset="75%" stop-color="#9C51F5" />
-      <stop offset="100%" stop-color="#7442F5" />
-    </linearGradient>
+    <!-- Frosted Pill Clip Path -->
+    <clipPath id="pillClip">
+      <rect x="122" y="346" width="268" height="92" rx="38" ry="38" />
+    </clipPath>
 
-    
-    <linearGradient id="rightLegGrad" x1="20%" y1="0%" x2="80%" y2="100%">
-      <stop offset="0%" stop-color="#D464F7" />
-      <stop offset="55%" stop-color="#9B4BF5" />
-      <stop offset="100%" stop-color="#6D3AE0" />
-    </linearGradient>
+    <!-- Frosted Glass Backdrop Blur -->
+    <filter id="glassBlur" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="13.5" />
+    </filter>
 
-    
-    <linearGradient id="bottomFoldGrad" x1="5%" y1="80%" x2="95%" y2="25%">
-      <stop offset="0%" stop-color="#7B4BF7" />
-      <stop offset="40%" stop-color="#6C8CF7" />
-      <stop offset="78%" stop-color="#56D8F5" />
-      <stop offset="100%" stop-color="#6DF2F2" />
-    </linearGradient>
-
-    
+    <!-- Translucent Frosted Blue Glass Fill -->
     <linearGradient id="glassFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.30" />
-      <stop offset="45%" stop-color="#C8DCF8" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#EBF1FA" stop-opacity="0.22" />
+      <stop offset="0%" stop-color="#DCEAF9" stop-opacity="0.58" />
+      <stop offset="45%" stop-color="#8AA6CB" stop-opacity="0.68" />
+      <stop offset="100%" stop-color="#4E70A6" stop-opacity="0.88" />
     </linearGradient>
 
-    
-    <linearGradient id="glassStroke" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75" />
-      <stop offset="50%" stop-color="#B8CCF0" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.55" />
+    <!-- Subtle Curved Top Glass Highlight Sheen -->
+    <linearGradient id="topSheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.40" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
     </linearGradient>
 
-    
-    <filter id="foldShadow" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#060A17" flood-opacity="0.45" />
-    </filter>
+    <!-- Harmonious Directional Dark-Blue Pill Border Gradient -->
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#436EA8" />
+      <stop offset="50%" stop-color="#2E5890" />
+      <stop offset="100%" stop-color="#1F457A" />
+    </linearGradient>
 
-    
-    <filter id="pillShadow" x="-20%" y="-25%" width="140%" height="160%">
-      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#050814" flood-opacity="0.55" />
-    </filter>
+    <!-- Delicate Inner Glass Specular Rim Gradient -->
+    <linearGradient id="innerRimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.52" />
+      <stop offset="55%" stop-color="#C8E1FF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#9AC4FA" stop-opacity="0.32" />
+    </linearGradient>
   </defs>
 
-  
-  <rect x="16" y="16" width="480" height="480" rx="116" ry="116" fill="url(#bgGrad)" stroke="url(#rimGrad)" stroke-width="3" />
-  <rect x="16" y="16" width="480" height="480" rx="116" ry="116" fill="url(#ambientGlow)" />
+  <!-- 1. Main Auxio-Inspired Geometric Music-Note Mark -->
+  <path d="M 212 258 L 136 334 L 208 406 L 278 336 L 278 96 L 390 208"
+        fill="none"
+        stroke="url(#noteGrad)"
+        stroke-width="46"
+        stroke-linecap="round"
+        stroke-linejoin="round" />
 
-  
-  <path d="M 256 126 L 354 310" fill="none" stroke="url(#rightLegGrad)" stroke-width="58" stroke-linecap="round" />
+  <!-- 2. Frosted Glass Player Pill (Clipped Refraction + Blue Glass Fill) -->
+  <g clip-path="url(#pillClip)">
+    <!-- Frosted Backdrop Refraction of Underlying Mark -->
+    <path d="M 212 258 L 136 334 L 208 406 L 278 336 L 278 96 L 390 208"
+          fill="none"
+          stroke="url(#noteGrad)"
+          stroke-width="48"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          filter="url(#glassBlur)"
+          opacity="0.88" />
 
-  
-  <path d="M 148 354 L 256 126 L 288 186" fill="none" stroke="url(#leftLegGrad)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Frosted Blue Glass Fill -->
+    <rect x="122" y="346" width="268" height="92" rx="38" ry="38"
+          fill="url(#glassFill)" />
 
-  
-  <path d="M 122 346
-           C 116 376, 144 394, 178 386
-           L 364 344
-           C 394 338, 400 310, 386 286
-           L 344 214
-           C 356 254, 336 284, 294 294
-           L 146 326
-           C 130 330, 124 336, 122 346 Z" fill="url(#bottomFoldGrad)" filter="url(#foldShadow)" />
+    <!-- Subtle Curved Top Glass Highlight Sheen -->
+    <path d="M 160 347 H 352 A 37 37 0 0 1 389 384 V 386 Q 256 364 123 386 V 384 A 37 37 0 0 1 160 347 Z"
+          fill="url(#topSheen)" />
+    <!-- Delicate Inner Glass Specular Rim (1.5px Inset) -->
+    <rect x="123.5" y="347.5" width="265" height="89" rx="36.5" ry="36.5"
+          fill="none"
+          stroke="url(#innerRimGrad)"
+          stroke-width="1.5" />
+  </g>
 
-  
-  <g filter="url(#pillShadow)">
-    <rect x="150" y="328" width="212" height="84" rx="42" ry="42" fill="url(#glassFill)" stroke="url(#glassStroke)" stroke-width="2.5" />
+  <!-- 3. Harmonious Directional Dark-Blue Outer Border -->
+  <rect x="122" y="346" width="268" height="92" rx="38" ry="38"
+        fill="none"
+        stroke="url(#borderGrad)"
+        stroke-width="3"
+        stroke-opacity="0.75" />
 
-    
-    <rect x="172" y="332" width="168" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.14" />
+  <!-- 4. Pure White Rounded Play Triangle -->
+  <path d="M 164 373 Q 164 365 172 370 L 201 387 Q 208 392 201 397 L 172 414 Q 164 419 164 411 Z"
+        fill="#FFFFFF" />
 
-    
-    <path d="M 192 353 L 220 370 L 192 387 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" />
-
-    
-    <g>
-      <rect x="240" y="362" width="5" height="16" rx="2.5" fill="#FFFFFF" fill-opacity="0.90" />
-      <rect x="250" y="354" width="5" height="32" rx="2.5" fill="#FFFFFF" fill-opacity="0.95" />
-      <rect x="260" y="346" width="5" height="48" rx="2.5" fill="#FFFFFF" fill-opacity="1.00" />
-      <rect x="270" y="356" width="5" height="28" rx="2.5" fill="#FFFFFF" fill-opacity="0.95" />
-      <rect x="280" y="362" width="5" height="16" rx="2.5" fill="#EBF1FA" fill-opacity="0.80" />
-      <rect x="290" y="364" width="5" height="12" rx="2.5" fill="#DCE6F7" fill-opacity="0.65" />
-      <rect x="300" y="358" width="5" height="24" rx="2.5" fill="#DCE6F7" fill-opacity="0.60" />
-      <rect x="310" y="352" width="5" height="36" rx="2.5" fill="#DCE6F7" fill-opacity="0.55" />
-      <rect x="320" y="360" width="5" height="20" rx="2.5" fill="#DCE6F7" fill-opacity="0.50" />
-      <rect x="330" y="365" width="5" height="10" rx="2.5" fill="#DCE6F7" fill-opacity="0.45" />
-    </g>
+  <!-- 5 Symmetrical Rounded Vertical Waveform Bars -->
+  <g stroke="#FFFFFF" stroke-width="12" stroke-linecap="round">
+    <line x1="244" y1="382" x2="244" y2="402" />
+    <line x1="268" y1="373" x2="268" y2="411" />
+    <line x1="292" y1="364" x2="292" y2="420" />
+    <line x1="316" y1="373" x2="316" y2="411" />
+    <line x1="340" y1="382" x2="340" y2="402" />
   </g>
 </svg>
