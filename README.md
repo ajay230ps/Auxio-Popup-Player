@@ -102,7 +102,7 @@
 Building locally requires **JDK 21** and `ninja-build` (on Linux) along with the vendored Media3 + FFmpeg repository ([`OxygenCobalt/media`](https://github.com/OxygenCobalt/media)).
 
 ```bash
-git clone --recurse-submodules https://github.com/OxygenCobalt/media.git media
+git clone --recurse-submodules [https://github.com/OxygenCobalt/media.git](https://github.com/OxygenCobalt/media.git) media
 ./gradlew :popup:assembleRelease
 ```
 
@@ -114,7 +114,7 @@ You can also trigger signed Release or Debug builds directly from the **Actions*
 
 > ### Huge thanks to [OxygenCobalt](https://github.com/OxygenCobalt) — creator of [Auxio](https://github.com/OxygenCobalt/Auxio)
 >
-> **Auxio Popup Player** exists entirely because of the incredible work behind **[Auxio](https://github.com/OxygenCobalt/Auxio)**.
+> **Boring Popup Player** exists entirely because of the incredible work behind **[Auxio](https://github.com/OxygenCobalt/Auxio)**.
 >
 > Auxio is my daily-driver music player, and this standalone popup player is built directly on top of its design language and Media3/FFmpeg playback foundation.
 >
