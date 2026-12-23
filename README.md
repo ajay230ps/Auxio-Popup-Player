@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/auxio_popup_icon.svg" width="112" alt="Auxio Popup Player Icon" />
+  <img src="assets/auxio_popup_icon.svg" width="112" alt="Boring Popup Player Icon" />
 </p>
 
-<h1 align="center">Auxio Popup Player</h1>
+<h1 align="center">Boring Popup Player</h1>
 
 <p align="center">
   A lightweight, standalone translucent popup audio player for Android.<br/>
@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ajay230ps/Auxio-Popup-Player/releases"><img src="https://img.shields.io/github/v/release/ajay230ps/Auxio-Popup-Player?label=Release" alt="Latest Release" /></a>
+  <a href="https://github.com/ajay230ps/Boring-Popup-Player/releases"><img src="https://img.shields.io/github/v/release/ajay230ps/Boring-Popup-Player?label=Release" alt="Latest Release" /></a>
   <img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Android" />
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPLv3" /></a>
 </p>
@@ -88,12 +88,12 @@
 
 ## Installation & Usage
 
-1. Download the latest `Auxio-Popup-Player-v*.apk` from the [Releases](https://github.com/ajay230ps/Auxio-Popup-Player/releases) page and install it (`com.ajay.auxiopopup`).
+1. Download the latest `Boring-Popup-Player-v*.apk` from the [Releases](https://github.com/ajay230ps/Boring-Popup-Player/releases) page and install it (`com.ajay.auxiopopup`).
 2. Open any audio file from your file manager (or any app that sends audio intents).
-3. Choose **Auxio Popup Player** from the *"Open with"* chooser (and optionally set it as your default handler).
+3. Choose **Boring Popup Player** from the *"Open with"* chooser (and optionally set it as your default handler).
 4. Tap the **headphones icon** if you want playback to continue after closing the popup.
 
-> **Note:** Because there is no launcher icon, manage permissions or uninstall the app via **Settings → Apps → Auxio Popup Player**.
+> **Note:** Because there is no launcher icon, manage permissions or uninstall the app via **Settings → Apps → Boring Popup Player**.
 
 ---
 
