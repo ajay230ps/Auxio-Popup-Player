@@ -1,4 +1,4 @@
-name: Build Auxio Popup Player
+name: Build Boring Popup Player
 
 on:
   workflow_dispatch:
@@ -85,10 +85,10 @@ jobs:
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
 
           if [ "${{ inputs.build_type }}" = "release" ]; then
-            APK_NAME="Auxio-Popup-Player-${TAG}.apk"
+            APK_NAME="Boring-Popup-Player-${TAG}.apk"
             cp ./popup/build/outputs/apk/release/popup-release.apk "${RUNNER_TEMP}/${APK_NAME}"
           else
-            APK_NAME="Auxio-Popup-Player-${TAG}-debug.apk"
+            APK_NAME="Boring-Popup-Player-${TAG}-debug.apk"
             cp ./popup/build/outputs/apk/debug/popup-debug.apk "${RUNNER_TEMP}/${APK_NAME}"
           fi
           echo "apk_path=${RUNNER_TEMP}/${APK_NAME}" >> "$GITHUB_OUTPUT"
@@ -97,14 +97,14 @@ jobs:
         if: ${{ inputs.build_type == 'release' }}
         uses: actions/upload-artifact@v4
         with:
-          name: Auxio_Popup_Player_Release
+          name: Boring_Popup_Player_Release
           path: ${{ steps.version.outputs.apk_path }}
 
       - name: Upload Debug APK artifact
         if: ${{ inputs.build_type == 'debug' }}
         uses: actions/upload-artifact@v4
         with:
-          name: Auxio_Popup_Player_Debug
+          name: Boring_Popup_Player_Debug
           path: ${{ steps.version.outputs.apk_path }}
 
       - name: Create Draft GitHub Release
@@ -112,7 +112,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.version.outputs.tag }}
-          name: Auxio Popup Player ${{ steps.version.outputs.tag }}
+          name: Boring Popup Player ${{ steps.version.outputs.tag }}
           draft: true
           generate_release_notes: true
           files: ${{ steps.version.outputs.apk_path }}
